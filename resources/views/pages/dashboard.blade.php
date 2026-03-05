@@ -2,6 +2,13 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+  <main class="ml-72 flex-1 p-8">
+    {{-- Message de succès (connexion / déconnexion) --}}
+@if(session('success'))
+    <div class="bg-green-50 border border-green-200 text-green-700 px-5 py-4 rounded-2xl mb-6 text-lg flex items-center gap-3">
+        <span class="text-2xl">✅</span> {{ session('success') }}
+    </div>
+@endif
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
